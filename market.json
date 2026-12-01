@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T19:13:55Z",
-  "gold_usd_per_troy_oz": 3653.49,
-  "gold_as_of": "2026-11-27",
+  "generated_at": "2026-12-01T00:04:39Z",
+  "gold_usd_per_troy_oz": 3619.07,
+  "gold_as_of": "2026-12-01",
   "gold_source": "Spot gold, USD per fine troy ounce",
   "us_equity_market_value_usd": 109244695000000.0,
   "equity_as_of": "2026-06-30",
